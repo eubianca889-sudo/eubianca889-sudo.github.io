@@ -1,11 +1,128 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <title>Café Seoul</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #f8f5f2;
+      color: #333;
+    }
+
+    header {
+      background: url('11d59382dd21bcb7342d0817a348cac8.jpg') no-repeat center/cover;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgb(236, 229, 235);
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 4rem;
+      margin: 0;
+      letter-spacing: 2px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+
+    }
+
+    header p {
+    color: #ffffff;
+    font-weight: bold;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    }
+
+    .btn {
+      background: #6b4f4f;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      cursor: pointer;
+      margin-top: 20px;
+      font-size: 1rem;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .item {
+      background: white;
+      padding: 20px;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
 </head>
+
 <body>
-    <h1> bianca 1234567</h1>
+
+<header>
+  <div>
+    <h1>Café Seoul</h1>
+    <p>Experiência coreana em cada xícara ☕</p>
+    <button class="btn">Ver Menu</button>
+  </div>
+</header>
+
+<section>
+  <h2>Sobre Nós</h2>
+  <p>
+    Inspirados nas cafeterias de Seul, oferecemos bebidas especiais, sobremesas delicadas
+    e um ambiente acolhedor para você relaxar.
+  </p>
+</section>
+
+<section>
+  <h2>Nosso Menu</h2>
+  <div class="menu">
+    <div class="item">
+      <h3>Dalgona Coffee</h3>
+      <p>Café cremoso coreano</p>
+    </div>
+    <div class="item">
+      <h3>Bingsu</h3>
+      <p>Sobremesa gelada com frutas</p>
+    </div>
+    <div class="item">
+      <h3>Matcha Latte</h3>
+      <p>Chá verde premium</p>
+    </div>
+    <div class="item">
+      <h3>Milk Tea</h3>
+      <p>Chá com leite estilo coreano</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Visite-nos</h2>
+  <p>Rua Kim Park, 937 - Fortaleza</p>
+  <p>Aberto de segunda à sexta: 08h às 20h</p>
+</section>
+
+<footer>
+  <p>© 2026 Café Seoul • Todos os direitos reservados</p>
+</footer>
+
 </body>
 </html>
